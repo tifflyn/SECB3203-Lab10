@@ -39,7 +39,16 @@ def plot_group_scatter(df, x: str, y: str, group: str, ax=None):
 
 def plot_qc_counts(counts: dict[str, int], ax=None):
     """Bar chart of QC decisions; the y axis starts at zero."""
-    raise NotImplementedError("TODO: implement plot_qc_counts")
+    ax = _axes(ax)
+
+    labels = list(counts.keys())          # Preserves dictionary insertion order
+    heights = list(counts.values())
+
+    ax.bar(labels, heights, color=BRAND)  # Sets tick labels & bar heights in order
+    ax.set_ylim(bottom=0)                 # Explicitly guarantees y-axis starts at 0
+    ax.set_ylabel("Number of reads")      # Describe what is counted
+    ax.set_title("QC read counts")        # Non-empty title
+    return ax
 
 
 def save_figure(fig, path, dpi: int = 300) -> Path:
