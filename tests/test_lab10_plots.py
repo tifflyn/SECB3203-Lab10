@@ -4,8 +4,8 @@ import pytest
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from plots import plot_gc_histogram
 from matplotlib.patches import Rectangle
+from plots import plot_gc_histogram
 
 
 @pytest.fixture(autouse=True)

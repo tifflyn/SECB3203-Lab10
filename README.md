@@ -20,5 +20,7 @@ Student: Tey Xin Yi, A24CS0201
 - `AI_USE_LOG.md` : my AI prompt log (or nil return)
 
 ## Notes
-All data are synthetic. Write here one thing you changed after looking at your own figure.
+All data are synthetic. 
+**Write here one thing you changed after looking at your own figure.**
+
 After viewing results/qc_counts.png, I added an x-axis label (QC decision) and faint horizontal gridlines in plot_qc_counts so bar heights are easier to read from the y-axis.

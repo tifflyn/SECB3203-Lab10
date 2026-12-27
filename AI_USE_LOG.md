@@ -37,7 +37,7 @@
 - My change: Cleaned up inline comments in `src/plots.py` and prepared to add the remaining two figures in `src/make_figures.py`.
 - Used in: `src/make_figures.py`, `src/plots.py`
 
-## Entry 4
+## Entry 3
 
 - Date: 2026-12-26 23:11
 - Tool: Google DeepMind (2026). Antigravity (Gemini). Retrieved 26 December 2026 from https://antigravity.google
@@ -48,7 +48,7 @@
 - My change: Wrote `main()` and added the two missing figure blocks in `src/make_figures.py`.
 - Used in: `src/make_figures.py` (`main`)
 
-## Entry 5
+## Entry 4
 
 - Date: 2026-12-26 23:35
 - Tool: Google DeepMind (2026). Antigravity (Gemini). Retrieved 26 December 2026 from https://antigravity.google
@@ -59,7 +59,7 @@
 - My change: Fixed the indentation of `if __name__ == "__main__":` in `src/make_figures.py`.
 - Used in: `src/make_figures.py`
 
-## Entry 6
+## Entry 5
 
 - Date: 2026-12-26 23:38
 - Tool: Google DeepMind (2026). Antigravity (Gemini). Retrieved 26 December 2026 from https://antigravity.google
@@ -70,7 +70,7 @@
 - My change: Removed the unused `# noqa: E402` in `src/make_figures.py` and added the blank line between imports in `src/plots.py`.
 - Used in: `src/make_figures.py`, `src/plots.py`
 
-## Entry 7
+## Entry 6
 
 - Date: 2026-12-27 11:50
 - Tool: Google DeepMind (2026). Antigravity (Gemini). Retrieved 27 December 2026 from https://antigravity.google
@@ -81,7 +81,7 @@
 - My change: Renamed the third test to `test_histogram_value_counted`, stored the input list in `values`, and cleaned up unused imports.
 - Used in: `tests/test_lab10_plots.py`
 
-## Entry 8
+## Entry 7
 
 - Date: 2026-12-27 11:58
 - Tool: Google DeepMind (2026). Antigravity (Gemini). Retrieved 27 December 2026 from https://antigravity.google
